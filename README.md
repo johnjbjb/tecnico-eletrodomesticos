@@ -2,7 +2,7 @@
 
 Sistema para técnico de máquina de lavar, geladeira e eletrodomésticos, com orçamento por aparelho e defeito, visita técnica agendada e acompanhamento do conserto.
 
-_Demonstração ao vivo em breve._
+[![Demonstração ao vivo](https://img.shields.io/badge/Demonstração_ao_vivo-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tecnico-eletronico-demo.jonathansantosborges2012.workers.dev/)
 
 ## Tour visual
 
